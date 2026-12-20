@@ -1,0 +1,7 @@
+data/
+submissions/
+.venv/
+__pycache__/
+*.pyc
+models/retrained.cbm
+models/yeti_ru_final_300.cbm

@@ -1,0 +1,41 @@
+[
+  {
+    "trial": 10,
+    "params": {
+      "depth": 6,
+      "learning_rate": 0.08322331810474268,
+      "l2_leaf_reg": 4.2512070686225485,
+      "subsample": 0.8864721702111077,
+      "rsm": 0.598955833069786,
+      "decay": 0.9386838104739939,
+      "weight": 3
+    },
+    "trees": 130
+  },
+  {
+    "trial": 3,
+    "params": {
+      "depth": 6,
+      "learning_rate": 0.13,
+      "l2_leaf_reg": 4.0,
+      "subsample": 0.85,
+      "rsm": 0.8,
+      "decay": 0.92,
+      "weight": 2
+    },
+    "trees": 130
+  },
+  {
+    "trial": 2,
+    "params": {
+      "depth": 6,
+      "learning_rate": 0.13,
+      "l2_leaf_reg": 4.0,
+      "subsample": 0.85,
+      "rsm": 0.8,
+      "decay": 0.92,
+      "weight": 5
+    },
+    "trees": 130
+  }
+]
